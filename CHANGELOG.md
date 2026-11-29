@@ -1,5 +1,8 @@
 # Stormzy's Nightmare Zone Pro - Changelog
 
+## v1.10.4
+- Setup tab: removed the travel explanation text.
+
 ## v1.10.3
 - Test release 2: another "Check for updates" check.
 

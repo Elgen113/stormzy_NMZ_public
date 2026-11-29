@@ -1,6 +1,6 @@
 {
-  "version": "1.10.3",
+  "version": "1.10.4",
   "jar": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/NMZ-Pro-EpicBot.jar",
   "changelog": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/CHANGELOG.md",
-  "notes": "- Test release 2: another \"Check for updates\" check."
+  "notes": "- Setup tab: removed the travel explanation text."
 }
