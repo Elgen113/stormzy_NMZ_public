@@ -1,5 +1,9 @@
 # Stormzy's Nightmare Zone Pro - Changelog
 
+## v1.11.2
+- Missing gear is logged clearly, once per item: "We do not have [item] worn or at bank!"
+- The unsaved-changes warning only comes when a setting really changed, and it names the changed settings.
+
 ## v1.11.1
 - Barrel "Take" really stops after 3 failed tries (it kept clicking), and the log says what the game answered.
 - Gear the bank doesn't have: logged once (with similar bank items) and the bot carries on without it instead of banking again and again.
