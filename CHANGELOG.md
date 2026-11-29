@@ -1,0 +1,21 @@
+# Stormzy's Nightmare Zone Pro - Changelog
+
+## v1.10.0
+- New Method panel (Setup tab): presets "Overload + Absorption (1 HP AFK)", "Prayer potions + protection prayer",
+  "Prayer potions + Overload", "Brews / normal HP", or "Custom" where every part can be ticked on its own
+  (overload, absorption, rock cake, Rapid Heal flick, prayer potions, brews). A line under it explains what the bot will do.
+- "Check for updates" button: downloads the newest NMZ-Pro-EpicBot.jar from GitHub into EpicBot\Scripts
+  (replaced automatically after EpicBot closes when the jar is in use). The window also shows when an update is available.
+
+## v1.9.0
+- Rock cake starts only after the overload has taken exactly 50 HP.
+
+## v1.8.9
+- Rock cake failsafes: none while the overload deals damage, none in the last 30 s of an overload, none until a new overload is drunk.
+
+## v1.8.8
+- Dominic dialogue no longer gets stuck on the "I'll want N coins" line.
+- Attacks a monster after ~20 s without combat XP; double check of the monster list; no world hop during a dialogue; Hardcore worlds skipped.
+
+## v1.8.7
+- XP/H resets per task when a skill comes back in the task list.
