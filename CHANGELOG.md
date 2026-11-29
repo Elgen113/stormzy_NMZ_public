@@ -1,5 +1,11 @@
 # Stormzy's Nightmare Zone Pro - Changelog
 
+## v1.11.0
+- Profiles: the dropdown at the bottom lists all saved profiles (folder Script Settings\Stormzy's NMZ).
+  Pick one to load it. Save with the same name = overwrite, a new name = a new profile. Delete removes one.
+- The script always starts with the profile that was used last.
+- Closing the window with unsaved changes asks to save first (also when loading another profile).
+
 ## v1.10.8
 - Buying potions: only the shortfall for the next dream (counted from inventory + barrels + bank), never extra stock.
 
