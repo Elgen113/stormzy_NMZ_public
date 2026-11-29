@@ -1,5 +1,8 @@
 # Stormzy's Nightmare Zone Pro - Changelog
 
+## v1.10.2
+- Test release: checks that "Check for updates" downloads and replaces NMZ-Pro-EpicBot.jar.
+
 ## v1.10.1
 - Check for updates moved to the Debug tab.
 - Updater: reads the GitHub release correctly and uses a simpler download method that works on every setup.
