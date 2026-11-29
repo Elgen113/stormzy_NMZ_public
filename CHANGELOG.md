@@ -1,5 +1,12 @@
 # Stormzy's Nightmare Zone Pro - Changelog
 
+## v1.10.7
+- Dominic: the Yes/No after "I'll want N coins" is answered with Yes again (it said No, so the dream didn't start).
+- Smarter potion stock: counts inventory + barrels + bank (no Check needed) and only goes to the rewards chest when
+  that can't cover the next dream. Then it buys once for this dream + extra dreams (Coffer & Rewards tab, default 2),
+  which wait in the barrels; the next dreams only need Take.
+- Updates: the jar is overwritten in place again, so stopping and starting the script is enough (no client restart).
+
 ## v1.10.6
 - Storing doses at a barrel: answers the "Yes, please." question (it looped before) and stops after 3 failed tries.
 - The log now shows the chosen method at the start and why it stores doses.

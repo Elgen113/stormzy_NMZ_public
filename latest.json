@@ -1,6 +1,6 @@
 {
-  "version": "1.10.6",
+  "version": "1.10.7",
   "jar": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/NMZ-Pro-EpicBot.jar",
   "changelog": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/CHANGELOG.md",
-  "notes": "- Storing doses at a barrel: answers the \"Yes, please.\" question (it looped before) and stops after 3 failed tries.\n- The log now shows the chosen method at the start and why it stores doses."
+  "notes": "- Dominic: the Yes/No after \"I'll want N coins\" is answered with Yes again (it said No, so the dream didn't start).\n- Smarter potion stock: counts inventory + barrels + bank (no Check needed) and only goes to the rewards chest when\n  that can't cover the next dream. Then it buys once for this dream + extra dreams (Coffer & Rewards tab, default 2),\n  which wait in the barrels; the next dreams only need Take.\n- Updates: the jar is overwritten in place again, so stopping and starting the script is enough (no client restart)."
 }
