@@ -1,5 +1,10 @@
 # Stormzy's Nightmare Zone Pro - Changelog
 
+## v1.11.1
+- Barrel "Take" really stops after 3 failed tries (it kept clicking), and the log says what the game answered.
+- Gear the bank doesn't have: logged once (with similar bank items) and the bot carries on without it instead of banking again and again.
+- Coffer: with no coins but enough in the coffer for a dream it carries on instead of stopping; bank trips are counted per reason.
+
 ## v1.11.0
 - Profiles: the dropdown at the bottom lists all saved profiles (folder Script Settings\Stormzy's NMZ).
   Pick one to load it. Save with the same name = overwrite, a new name = a new profile. Delete removes one.

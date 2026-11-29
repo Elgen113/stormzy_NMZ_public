@@ -1,6 +1,6 @@
 {
-  "version": "1.11.0",
+  "version": "1.11.1",
   "jar": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/NMZ-Pro-EpicBot.jar",
   "changelog": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/CHANGELOG.md",
-  "notes": "- Profiles: the dropdown at the bottom lists all saved profiles (folder Script Settings\\Stormzy's NMZ).\n  Pick one to load it. Save with the same name = overwrite, a new name = a new profile. Delete removes one.\n- The script always starts with the profile that was used last.\n- Closing the window with unsaved changes asks to save first (also when loading another profile)."
+  "notes": "- Barrel \"Take\" really stops after 3 failed tries (it kept clicking), and the log says what the game answered.\n- Gear the bank doesn't have: logged once (with similar bank items) and the bot carries on without it instead of banking again and again.\n- Coffer: with no coins but enough in the coffer for a dream it carries on instead of stopping; bank trips are counted per reason."
 }
