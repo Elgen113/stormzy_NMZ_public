@@ -1,6 +1,6 @@
 {
-  "version": "1.10.0",
+  "version": "1.10.1",
   "jar": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/NMZ-Pro-EpicBot.jar",
   "changelog": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/CHANGELOG.md",
-  "notes": "- New Method panel (Setup tab): presets \"Overload + Absorption (1 HP AFK)\", \"Prayer potions + protection prayer\",\n  \"Prayer potions + Overload\", \"Brews / normal HP\", or \"Custom\" where every part can be ticked on its own\n  (overload, absorption, rock cake, Rapid Heal flick, prayer potions, brews). A line under it explains what the bot will do.\n- \"Check for updates\" button: downloads the newest NMZ-Pro-EpicBot.jar from GitHub into EpicBot\\Scripts\n  (replaced automatically after EpicBot closes when the jar is in use). The window also shows when an update is available."
+  "notes": "- Check for updates moved to the Debug tab.\n- Updater: reads the GitHub release correctly and uses a simpler download method that works on every setup."
 }

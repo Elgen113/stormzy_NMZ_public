@@ -1,5 +1,9 @@
 # Stormzy's Nightmare Zone Pro - Changelog
 
+## v1.10.1
+- Check for updates moved to the Debug tab.
+- Updater: reads the GitHub release correctly and uses a simpler download method that works on every setup.
+
 ## v1.10.0
 - New Method panel (Setup tab): presets "Overload + Absorption (1 HP AFK)", "Prayer potions + protection prayer",
   "Prayer potions + Overload", "Brews / normal HP", or "Custom" where every part can be ticked on its own
