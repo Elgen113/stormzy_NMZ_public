@@ -1,5 +1,8 @@
 # Stormzy's Nightmare Zone Pro - Changelog
 
+## v1.10.8
+- Buying potions: only the shortfall for the next dream (counted from inventory + barrels + bank), never extra stock.
+
 ## v1.10.7
 - Dominic: the Yes/No after "I'll want N coins" is answered with Yes again (it said No, so the dream didn't start).
 - Smarter potion stock: counts inventory + barrels + bank (no Check needed) and only goes to the rewards chest when
