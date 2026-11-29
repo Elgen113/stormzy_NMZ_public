@@ -1,5 +1,9 @@
 # Stormzy's Nightmare Zone Pro - Changelog
 
+## v1.10.6
+- Storing doses at a barrel: answers the "Yes, please." question (it looped before) and stops after 3 failed tries.
+- The log now shows the chosen method at the start and why it stores doses.
+
 ## v1.10.5
 - Test release: another "Check for updates" check.
 

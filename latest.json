@@ -1,6 +1,6 @@
 {
-  "version": "1.10.5",
+  "version": "1.10.6",
   "jar": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/NMZ-Pro-EpicBot.jar",
   "changelog": "https://raw.githubusercontent.com/Elgen113/stormzy_NMZ_public/main/CHANGELOG.md",
-  "notes": "- Test release: another \"Check for updates\" check."
+  "notes": "- Storing doses at a barrel: answers the \"Yes, please.\" question (it looped before) and stops after 3 failed tries.\n- The log now shows the chosen method at the start and why it stores doses."
 }
